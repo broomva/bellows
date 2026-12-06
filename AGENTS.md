@@ -99,8 +99,8 @@ Every change should fit one of three buckets:
    cargo test  --workspace --all-features
    cargo clippy --workspace --all-targets -- -D warnings
    cargo fmt --all -- --check
-   cargo deny check
    ```
+   Also useful: `cargo fmt --all` to format, `cargo deny check` for licences and advisories.
 
 3. **Conversation history is context.** Prior session logs are bridged
    into `docs/conversations/` (once `knowledge-graph-memory` is wired
